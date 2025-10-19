@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Product — Simple Marketing Page (No Bootstrap)</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Top nav (logo + links) -->
+  <header class="site-header">
+    <div class="container header__row">
+      <a class="brand" href="#">◎</a>
+      <nav class="nav">
+        <a href="#" class="nav__link">Tour</a>
+        <a href="#" class="nav__link">Product</a>
+        <a href="#" class="nav__link">Features</a>
+        <a href="#" class="nav__link">Enterprise</a>
+        <a href="#" class="nav__link">Support</a>
+        <a href="#" class="nav__link">Pricing</a>
+        <a href="#" class="nav__link">Cart</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Hero section (big headline + subhead + CTA + device shapes) -->
+  <section class="hero">
+    <div class="container hero__content">
+      <h1 class="hero__title">Punny headline</h1>
+      <p class="hero__lead">
+        And an even wittier subheading to boot. Jumpstart your marketing efforts
+        with this example based on Apple's marketing pages.
+      </p>
+      <a class="btn" href="#">Coming soon</a>
+    </div>
+    <!-- purely decorative “devices” using CSS only -->
+    <div aria-hidden="true" class="hero__device hero__device--left"></div>
+    <div aria-hidden="true" class="hero__device hero__device--right"></div>
+  </section>
+
+  <!-- Feature bands (dark / light like in the example) -->
+  <section class="band band--dark">
+    <div class="container band__grid">
+      <div class="band__text">
+        <h2>Another headline</h2>
+        <p>And an even wittier subheading.</p>
+      </div>
+      <div class="card-mock"></div>
+    </div>
+  </section>
+
+  <section class="band">
+    <div class="container band__grid">
+      <div class="band__text">
+        <h2>And lastly, this one</h2>
+        <p>Another interesting subheading explaining your product.</p>
+      </div>
+      <div class="card-mock"></div>
+    </div>
+  </section>
+
+  <!-- Three small feature rows -->
+  <section class="features">
+    <div class="container features__grid">
+      <article class="feature">
+        <div class="feature__img"></div>
+        <div class="feature__text">
+          <h3>Feature one</h3>
+          <p>Short explanation about how this solves a problem.</p>
+        </div>
+      </article>
+      <article class="feature">
+        <div class="feature__img"></div>
+        <div class="feature__text">
+          <h3>Feature two</h3>
+          <p>Another short line with a benefit or outcome.</p>
+        </div>
+      </article>
+      <article class="feature">
+        <div class="feature__img"></div>
+        <div class="feature__text">
+          <h3>Feature three</h3>
+          <p>One more value statement to convince the user.</p>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <footer class="site-footer">
+    <div class="container footer__row">
+      <small>© 2025 Your Company — Built with HTML + CSS (Grid & Flex)</small>
+      <nav class="footer__nav">
+        <a href="#">Privacy</a>
+        <a href="#">Terms</a>
+        <a href="#">Support</a>
+      </nav>
+    </div>
+  </footer>
+</body>
+</html>
